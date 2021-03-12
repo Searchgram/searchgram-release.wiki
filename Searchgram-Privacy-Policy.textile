@@ -3,21 +3,21 @@ This Privacy Policy sets out how we, Searchgram, an unofficial Telegram Messenge
 
 1.1 Privacy Principles
 Telegram has two fundamental principles when it comes to collecting and processing private data:
-
 We don't use your data to show you ads.
 We only store the data that Telegram needs to function as a secure and feature-rich messaging service.
+
 1.2. Terms of Service
 This Privacy Policy forms part of our Terms of Service, which describes the terms under which you use our Services and which are available at https://telegram.org/tos. This Privacy Policy should therefore be read in conjunction with those terms.
 
 1.3. Table of Contents
 This Privacy Policy explains the following:
+- the legal basis for processing your personal data;
+- what personal data we may collect from you;
+- how we keep your personal data safe;
+- what we may use your personal data for;
+- who your personal data may be shared with; and
+- your rights regarding your personal data.
 
-the legal basis for processing your personal data;
-what personal data we may collect from you;
-how we keep your personal data safe;
-what we may use your personal data for;
-who your personal data may be shared with; and
-your rights regarding your personal data.
 1.4. EEA Representative
 If you live in a country in the European Economic Area (EEA), the Services are provided by Telegram, which for the purposes of applicable data protection legislation is the data controller responsible for your personal data when you use our Services. However, as Telegram is located outside the EEA, we have designated one of our EEA-based group companies, Telegram UK Holdings Ltd (71-75 Shelton Street, Covent Garden, London, England, WC2H 9JQ), as a representative to whom you may direct any issues you have relating to our processing of your personal data.
 
@@ -97,7 +97,6 @@ Telegram has an API that allows third-party developers to create bots. Bots are 
 
 6.2. How Bots Can Receive Data
 You can send data to bot developers when you interact with their bots in one of these ways:
-
 By sending messages to a bot.
 By using an inline bot.
 By participating in a group with a bot.
@@ -113,6 +112,7 @@ If you click on links or buttons provided by the bot, the bot can potentially ge
 If the bot is a member of the same group with you, it may know you are a member.
 When you start your message with the username of an inline bot (e.g. @gif) the interface transforms so that everything you type becomes a query to that bot. This query is sent to the bot so that it can provide its service. We will warn you about this the first time you use an inline bot.
 Bots added to groups can operate in two modes: with access to messages in the group or without access. If the bot has access to messages, it can see everything that happens in the group. The interface clearly shows whether or not a bot has access to messages in groups.
+
 6.4. Bots Are Not Maintained by Telegram
 Other than our own bots, no other bots or third-party bot developers are affiliated with Telegram. They are completely independent from us. They should ask you for your permission before they access your data or you make it available to them.
 
@@ -171,11 +171,6 @@ By default, if you stop using Telegram and do not come online for at least 6 mon
 
 11. Changes to this Privacy Policy
 We will review and may update this Privacy Policy from time to time. Any changes to this Privacy Policy will become effective when we post the revised Privacy Policy on this page www.telegram.org/privacy. Please check our website frequently to see any updates or changes to our Privacy Policy, a summary of which we will set out below.
-
-March 25, 2019
-
-Expanded [10.2. Deleting Messages] with data on the new features in version 5.5, which allow both participants to remove any messages from one-on-one chats for both sides without a time limit.
-Important changes made to this Privacy Policy will be notified to you via Telegram.
 
 12. Questions and concerns
 If you have any questions about privacy and our data policies, please contact our @GDPRbot. Use the /access command to learn how to get a copy of your Telegram data and use the /contact command to leave a request, which we will answer at the earliest opportunity.
